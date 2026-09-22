@@ -24,6 +24,16 @@ It can also be used as a virtual camera through OBS Studio, allowing the Meme Ca
 
 ---
 
+## 🖼️ Reaction Examples
+
+### 🐴 Horse Reaction
+
+![Horse Reaction](reactions/horse.png)
+
+### 😲 Shocked Reaction
+
+![Shocked Reaction](reactions/shocked.jpg)
+
 ## 🎯 Supported Reactions
 
 | Gesture / Expression | Reaction |
